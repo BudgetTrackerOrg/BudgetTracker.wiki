@@ -11,4 +11,4 @@ Common Settings to have in your settings for the IDE:
     "editor.formatOnSave": true
 ```
 
-* _We should use format on save to ensure all files are neatly formatted._
+_We should use format on save to ensure all files are neatly formatted._
