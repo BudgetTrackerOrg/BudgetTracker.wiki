@@ -8,7 +8,7 @@ Common Settings to have in your settings for the IDE:
     "prettier.semi": false,
     "prettier.singleQuote": true,
     "prettier.tabWidth": 4,
-    "editor.renderWhitespace": "none",
-    "editor.cursorStyle": "line",
     "editor.formatOnSave": true
 ```
+
+* _We should use format on save to ensure all files are neatly formatted._
