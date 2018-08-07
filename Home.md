@@ -1,4 +1,4 @@
-Sate:
+State:
 ```
 {
     id: Number,
